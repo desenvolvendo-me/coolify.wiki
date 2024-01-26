@@ -2,9 +2,11 @@
 ## Principais Dúvidas
 1.  Responsabilidade Técnica
  
-* A responsabilidade é da empresa ou de um funcionário?
-* No PMOC precisa aparecer o funcionário que realizou a manutenção?
-* No PMOC quais são os dados da empresa e do responsável?
+* O responsável técnico é sempre a empresa, o funcionário ou ambos?
+* No PMOC pode ter mais de um responsável técnicos ou sempre é o mesmo?
+* No PMOC quais são os dados da empresa e do responsável técnico?
+![image](https://github.com/desenvolvendo-me/coolify/assets/15907252/8d45ea84-3bc1-4ed7-8d79-80f161773a57)
+
 
 2. Contingência
 

@@ -2,15 +2,15 @@
 ## Principais Dúvidas
 1.  Responsabilidade Técnica
  
-* O responsável técnico é sempre a empresa, o funcionário ou ambos?
-* No PMOC pode ter mais de um responsável técnicos ou sempre é o mesmo?
-* No PMOC quais são os dados da empresa e do responsável técnico?
+* O responsável técnico é sempre a empresa, o funcionário ou ambos? [NO WHATSAPP]
+* No PMOC pode ter mais de um responsável técnicos ou sempre é o mesmo? [NO WHATSAPP]
+* No PMOC quais são os dados da empresa e do responsável técnico? [NO WHATSAPP]
 ![image](https://github.com/desenvolvendo-me/coolify/assets/15907252/8d45ea84-3bc1-4ed7-8d79-80f161773a57)
 
 
 2. Contingência
 
-* As contingências do PMOC são por tipo de equipamento ou individual ou são sempre as mesmas?
+* As contingências do PMOC são por tipo de equipamento ou individual ou são sempre as mesmas? [NO WHATSAPP]
 
 3. PMOC
 

@@ -11,3 +11,8 @@
 2. Contingência
 
 * As contingências do PMOC são por tipo de equipamento ou individual ou são sempre as mesmas?
+
+3. PMOC
+
+* Existem manutenções depois que o PMOC foi gerado? Será gerado um novo PMOC somente para essa manutenção?
+* É possível gerar o PMOC de uma manutenção?

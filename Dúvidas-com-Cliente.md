@@ -1,5 +1,5 @@
-# Reunião Semana 29/01 à 02/02
-## Principais Dúvidas
+# Principais Dúvidas
+## Reunião Semana 29/01 à 02/02
 1.  Responsabilidade Técnica
  
 * O responsável técnico é sempre a empresa, o funcionário ou ambos? [NO WHATSAPP]
@@ -11,6 +11,8 @@
 2. Contingência
 
 * As contingências do PMOC são por tipo de equipamento ou individual ou são sempre as mesmas? [NO WHATSAPP]
+
+## Reunião Semana 05/02 à 09/02
 
 3. PMOC
 

@@ -15,6 +15,5 @@ PMOC
 - [ ] Existem manutenções depois que o PMOC foi gerado? Será gerado um novo PMOC somente para essa manutenção?
 - [ ] É possível gerar o PMOC de uma manutenção?
 
-4. Plano de Manutenção
-
+Plano de Manutenção
 - [ ] Como o usuário ver a possibilidade de criar o plano de manutenção no sistema? Para permitir criar um PMOC a partir desse plano?
